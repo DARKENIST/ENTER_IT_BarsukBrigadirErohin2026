@@ -10,8 +10,8 @@ include 'includes/header.php';
         </div>
         <div class="hero-text">
             <h1>ЗАКЛЕИВАНИЕ</h1>
-            <p>Мы предлагаем большой выбор клейких и специальных лент для ремонта и строительства бренда Avista.<br>
-            Специальные ленты Avista сегодня являются наиболее востребованными на отечественном рынке — они<br>
+            <p>Мы предлагаем большой выбор клейких и специальных лент для ремонта и строительства бренда Aviora.<br>
+            Специальные ленты Aviora сегодня являются наиболее востребованными на отечественном рынке — они<br>
             доносят высокий уровень потребителей благодаря своим превосходным потребительским свойствам,<br>
             простоте использования, надежности и доступной цене.</p>
         </div>
@@ -23,11 +23,11 @@ include 'includes/header.php';
             <img src="images/tape-acrylic.png" alt="Двусторонняя лента на акриловой основе">
             <h3>Двусторонняя Лента На Акриловой Основе</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">750 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="tape_acrylic_1">
                 <input type="hidden" name="name" value="Двусторонняя Лента На Акриловой Основе">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="750">
                 <input type="hidden" name="image" value="images/tape-acrylic.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -38,11 +38,11 @@ include 'includes/header.php';
             <img src="images/tape-thermal.png" alt="Для защиты термоизоляции">
             <h3>Для Защиты Термоизоляции</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">1 500 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="tape_thermal_2">
                 <input type="hidden" name="name" value="Для Защиты Термоизоляции">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="1500">
                 <input type="hidden" name="image" value="images/tape-thermal.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -53,11 +53,11 @@ include 'includes/header.php';
             <img src="images/protective-film.png" alt="Защитная пленка">
             <h3>Защитная Пленка</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">750 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="protective_film_3">
                 <input type="hidden" name="name" value="Защитная Пленка">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="750">
                 <input type="hidden" name="image" value="images/protective-film.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -68,11 +68,11 @@ include 'includes/header.php';
             <img src="images/electrical-tape.png" alt="Изолента">
             <h3>Изолента</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 000 000 ₽</div>
+            <div class="price">700 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="electrical_tape_4">
                 <input type="hidden" name="name" value="Изолента">
-                <input type="hidden" name="price" value="1000000">
+                <input type="hidden" name="price" value="700">
                 <input type="hidden" name="image" value="images/electrical-tape.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -83,11 +83,11 @@ include 'includes/header.php';
             <img src="images/glue.png" alt="Клей">
             <h3>Клей</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">1 500 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="glue_5">
                 <input type="hidden" name="name" value="Клей">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="1500">
                 <input type="hidden" name="image" value="images/glue.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -98,11 +98,11 @@ include 'includes/header.php';
             <img src="images/aluminum-tape.png" alt="Лента алюминиевая">
             <h3>Лента Алюминиевая</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">1 500 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="aluminum_tape_6">
                 <input type="hidden" name="name" value="Лента Алюминиевая">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="1500">
                 <input type="hidden" name="image" value="images/aluminum-tape.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -113,11 +113,11 @@ include 'includes/header.php';
             <img src="images/reinforced-tape.png" alt="Лента армированная">
             <h3>Лента Армированная</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">1 500 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="reinforced_tape_7">
                 <input type="hidden" name="name" value="Лента Армированная">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="1500">
                 <input type="hidden" name="image" value="images/reinforced-tape.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -128,11 +128,11 @@ include 'includes/header.php';
             <img src="images/silk-tape.png" alt="Лента на шёлковой бумаге">
             <h3>Лента Двусторонняя На "Шёлковой" Бумаге</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">1 500 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="silk_tape_8">
                 <input type="hidden" name="name" value="Лента Двусторонняя На Шёлковой Бумаге">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="1500">
                 <input type="hidden" name="image" value="images/silk-tape.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -143,11 +143,11 @@ include 'includes/header.php';
             <img src="images/foam-tape.png" alt="Лента на вспененной основе">
             <h3>Лента Двусторонняя На Вспененной Основе</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">1 500 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="foam_tape_9">
                 <input type="hidden" name="name" value="Лента Двусторонняя На Вспененной Основе">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="1500">
                 <input type="hidden" name="image" value="images/foam-tape.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -158,11 +158,11 @@ include 'includes/header.php';
             <img src="images/polypropylene-tape.png" alt="Лента на полипропиленовой основе">
             <h3>Лента Двусторонняя На Полипропиленовой Основе</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">1 500 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="polyprop_tape_10">
                 <input type="hidden" name="name" value="Лента Двусторонняя На Полипропиленовой Основе">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="1500">
                 <input type="hidden" name="image" value="images/polypropylene-tape.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -171,13 +171,13 @@ include 'includes/header.php';
         <!-- 11 -->
         <div class="subcategory-product-card">
             <img src="images/fabric-tape.png" alt="Лента на тканной основе">
-            <h3>Лента Двусторонняя На Тканной Основе</h3>
+            <h3>Лента Двусторонняя На Тканевой Основе</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">987 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="fabric_tape_11">
                 <input type="hidden" name="name" value="Лента Двусторонняя На Тканной Основе">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="987">
                 <input type="hidden" name="image" value="images/fabric-tape.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -188,11 +188,11 @@ include 'includes/header.php';
             <img src="images/sealing-tape.png" alt="Лента для герметизации">
             <h3>Лента Для Герметизации</h3>
             <p>Длина: 14 м</p>
-            <div class="price">1 500 000 ₽</div>
+            <div class="price">545 ₽</div>
             <form action="add_to_cart.php" method="post">
                 <input type="hidden" name="id" value="sealing_tape_12">
                 <input type="hidden" name="name" value="Лента Для Герметизации">
-                <input type="hidden" name="price" value="1500000">
+                <input type="hidden" name="price" value="545">
                 <input type="hidden" name="image" value="images/sealing-tape.png">
                 <input type="hidden" name="quantity" value="1">
                 <button type="submit" class="btn-cart">В корзину</button>
@@ -207,7 +207,7 @@ include 'includes/header.php';
             <div class="popular-product-card">
                 <img src="images/monolit-tape.png" alt="Монолит лента">
                 <h3>Монолит</h3>
-                <p>Армированная клейкая лента МОНОЛИТ серия /24</p>
+                <p>Армированная клейкая лента МОНОЛИТ серая /24</p>
                 <div class="price">814 ₽</div>
                 <form action="add_to_cart.php" method="post">
                     <input type="hidden" name="id" value="monolit_tape_pop1">
@@ -221,8 +221,8 @@ include 'includes/header.php';
             <!-- 2 -->
             <div class="popular-product-card">
                 <img src="images/electrode-rs48.png" alt="Электроды RS-48/16">
-                <h3>Сварочные электроды RS-48/16</h3>
-                <p>(для углеродистых и низкоуглеродистых сталей)</p>
+                <h3>Сварочные электроды RS-48.18</h3>
+                <p>(для углеродистых и низколегированных сталей)</p>
                 <div class="price">243 ₽</div>
                 <form action="add_to_cart.php" method="post">
                     <input type="hidden" name="id" value="electrode_rs48_pop2">
@@ -236,8 +236,8 @@ include 'includes/header.php';
             <!-- 3 -->
             <div class="popular-product-card">
                 <img src="images/electrode-s46.png" alt="Электроды S-46">
-                <h3>Сварочные электроды S-46 (E6/13)</h3>
-                <p>(для низкоуглеродистых и низкоуглеродистых сталей)</p>
+                <h3>Сварочные электроды S-46 (E6013)</h3>
+                <p>(для низкоуглеродистых и низколегированных сталей)</p>
                 <div class="price">247 ₽</div>
                 <form action="add_to_cart.php" method="post">
                     <input type="hidden" name="id" value="electrode_s46_pop3">
@@ -251,7 +251,7 @@ include 'includes/header.php';
             <!-- 4 -->
             <div class="popular-product-card">
                 <img src="images/electrode-s4615.png" alt="Электроды S-46,15">
-                <h3>СВАРОЧНЫЕ ЭЛЕКТРОДЫ S-46,15 (UNIVERSAL)</h3>
+                <h3>СВАРОЧНЫЕ ЭЛЕКТРОДЫ S-46.15 (UNIVERSAL)</h3>
                 <div class="price">254 ₽</div>
                 <form action="add_to_cart.php" method="post">
                     <input type="hidden" name="id" value="electrode_s4615_pop4">
@@ -265,8 +265,8 @@ include 'includes/header.php';
             <!-- 5 -->
             <div class="popular-product-card">
                 <img src="images/epoxy-glue.png" alt="Эпоксидный клей">
-                <h3>Эпоксидный клей "СКАНДА" "3 минуты"</h3>
-                <p>(смешанное покрытие) S-36, из штука</p>
+                <h3>Эпоксидный клей "СЕКУНДА" "3 минуты"</h3>
+                <p>(смола+отвердитель) 3+3мл, в шприце</p>
                 <div class="price">99 ₽</div>
                 <form action="add_to_cart.php" method="post">
                     <input type="hidden" name="id" value="epoxy_glue_pop5">
