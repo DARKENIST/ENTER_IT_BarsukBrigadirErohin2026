@@ -69,4 +69,129 @@
     </div>
 </section>
 
+<!-- Модальное окно регистрации -->
+<div id="authModal" class="modal">
+    <div class="modal-content">
+        <span class="close">&times;</span>
+        <div class="tabs">
+            <button class="tab-btn active" data-tab="physical">Физическое лицо</button>
+            <button class="tab-btn" data-tab="legal">Юридическое лицо</button>
+        </div>
+
+        <!-- Форма для физического лица -->
+        <form id="physicalForm" class="auth-form active">
+            <div class="form-group">
+                <label>Адрес электронной почты*</label>
+                <input type="email" placeholder="sample@mail.ru" required>
+            </div>
+            <div class="form-group">
+                <label>Номер телефона*</label>
+                <input type="tel" placeholder="+7 (987) 654-32-10" required>
+            </div>
+            <div class="form-group">
+                <label>Пароль (минимум 6 символов)*</label>
+                <input type="password" required>
+            </div>
+            <div class="form-group">
+                <label>ФИО*</label>
+                <input type="text" placeholder="Иванов Иван Иванович" required>
+            </div>
+            <div class="form-group checkbox">
+                <label>
+                    <input type="checkbox"> Я согласен на политику конфиденциальности
+                </label>
+            </div>
+            <button type="submit" class="register-btn">Зарегистрироваться</button>
+            <div class="extra-links">
+                <a href="#">Вопросы и бонусы</a>
+                <a href="#">Установите тарифы</a>
+            </div>
+        </form>
+
+        <!-- Форма для юридического лица -->
+        <form id="legalForm" class="auth-form">
+            <div class="form-group">
+                <label>Адрес электронной почты*</label>
+                <input type="email" placeholder="sample@mail.ru" required>
+            </div>
+            <div class="form-group">
+                <label>Номер телефона*</label>
+                <input type="tel" placeholder="+7 (987) 654-32-10" required>
+            </div>
+            <div class="form-group">
+                <label>Пароль (минимум 6 символов)*</label>
+                <input type="password" required>
+            </div>
+            <div class="form-group">
+                <label>Название организации*</label>
+                <input type="text" placeholder="Организация" required>
+            </div>
+            <div class="form-group">
+                <label>ФИО*</label>
+                <input type="text" placeholder="Иванов Иван Иванович" required>
+            </div>
+            <div class="form-group">
+                <label>ИНН*</label>
+                <input type="text" placeholder="000 000 000 000" required>
+            </div>
+            <div class="form-group checkbox">
+                <label>
+                    <input type="checkbox"> Я согласен на политику конфиденциальности
+                </label>
+            </div>
+            <button type="submit" class="register-btn">Зарегистрироваться</button>
+            <div class="extra-links">
+                <a href="#">Вопросы и бонусы</a>
+                <a href="#">Установите тарифы</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+    // Получаем элементы
+    const modal = document.getElementById('authModal');
+    const userBtn = document.getElementById('openAuthModal');
+    const closeBtn = document.querySelector('.close');
+    const tabBtns = document.querySelectorAll('.tab-btn');
+    const forms = document.querySelectorAll('.auth-form');
+
+    // Открытие модального окна при клике на кнопку "Личный кабинет"
+    if (userBtn) {
+        userBtn.addEventListener('click', function(e) {
+            e.preventDefault();
+            modal.style.display = 'block';
+        });
+    }
+
+    // Закрытие по крестику
+    if (closeBtn) {
+        closeBtn.addEventListener('click', function() {
+            modal.style.display = 'none';
+        });
+    }
+
+    // Закрытие при клике вне окна
+    window.addEventListener('click', function(e) {
+        if (e.target === modal) {
+            modal.style.display = 'none';
+        }
+    });
+
+    // Переключение вкладок
+    tabBtns.forEach(btn => {
+        btn.addEventListener('click', function() {
+            const tabName = this.getAttribute('data-tab');
+            tabBtns.forEach(btn => btn.classList.remove('active'));
+            this.classList.add('active');
+            forms.forEach(form => form.classList.remove('active'));
+            if (tabName === 'physical') {
+                document.getElementById('physicalForm').classList.add('active');
+            } else {
+                document.getElementById('legalForm').classList.add('active');
+            }
+        });
+    });
+</script>
+
 <?php include 'includes/footer.php'; ?>

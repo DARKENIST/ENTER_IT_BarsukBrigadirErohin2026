@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ru">
 <head>
@@ -9,8 +10,10 @@
 <body>
 <div class="header">
     <div class="top-bar">
+    <a href="index.php" style="text-decoration: none; color: inherit;">
         <span>ИНТЕРНЕТ-МАГАЗИН</span>
-    </div>
+    </a>
+</div>
     <div class="main-header">
         <div class="top-row">
             <div class="logo-area">
@@ -27,8 +30,18 @@
                     <span>+7 (383) 263-75-10</span>
                 </div>
                 <div class="contact-item">
-                    <img src="images/icon-user.png" alt="user">
-                    <span>Личный кабинет</span>
+                    <?php if (isset($_SESSION['user_id'])): ?>
+                        <a href="account.php" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 8px;">
+                            <img src="images/icon-user.png" alt="user">
+                                <span><?= htmlspecialchars($_SESSION['user_name'] ?? 'Личный кабинет') ?></span>
+                         </a>
+                    <?php else: ?>
+                        <a href="#" id="openAuthModal" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 8px;">
+                            <img src="images/icon-user.png" alt="user">
+                                <span>Личный кабинет</span>
+                        </a>
+    <?php endif; ?>
+</div>
                 </div>
             </div>
         </div>
